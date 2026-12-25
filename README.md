@@ -6,12 +6,21 @@
 
 [LinkedIn](https://www.linkedin.com/in/theembeddedsoftwareengineer/) · [X](https://x.com/EmbeddedSDE) · [Hackster](https://www.hackster.io/shivamgupta/) · [About.me](https://about.me/Shivam.zombi/)
 
+## Press and recognition
+
+Ranked seventh globally at Plan ₿ Business School and was featured among 21 international fellows in [Corriere del Ticino](https://www.cdt.ch/news/ticino/al-termine-la-quarta-edizione-della-plan-summer-school-21-gli-studenti-meritevoli-giunti-a-lugano-da-tutto-il-mondo-per-studiare-bitcoin-400794). Also featured in [Diario El Salvador](https://diarioelsalvador.com/estudiantes-de-cubo-se-conectan-con-fondos-de-inversion-en-bitcoin/678007/) for connecting with Bitcoin investment funds.
+
+## Privacy phones and open hardware
+
+- **[Volla OS 16.0 Beta Testing](https://github.com/HelloVolla/volla-os-beta-test/issues?q=author%3Ashiivamgupta)**. I helped test Volla OS on the privacy-focused Volla Quintus phone, covering double-tap wake, camera, fingerprint, and battery diagnostics. Three of the four tracked issues were resolved.
+- **Hardware collaborations.** I’ve worked with M5Stack, Seeed Studio, Volla, PlugMate, Trezor, Ledger, Tangem, Apricorn, RT-Thread, and Solos.
+
 ## Selected work
 
+- **[RISC-V battery management system](https://www.startupindia.gov.in/content/sih/en/ams-application/challenge.html?applicationId=614af7f6e4b0552866de1c9b)**. I built the system at Webber Electrocorp. The project won the Uber Green Mobility Innovation Challenge.
 - **[Walkie-Talkie-LoRa](https://github.com/shiivamgupta/Walkie-Talkie-LoRa)** — Off-grid LoRa and ESP-NOW communicator on the M5Stack Cardputer ADV. Reached Stage 2 of the 2026 M5Stack Global Innovation Contest.
 - **[VibroSense AI](https://github.com/shiivamgupta/vibrosense-ai-nrf54lm20)** — Industrial vibration anomaly detection on the Nordic nRF54LM20 DK using Zephyr, BLE Mesh, and on-device ML.
 - **[OpenCSMP](https://github.com/ciscoDevNet/csmp-agent-lib)** — Contributed to Cisco's open-source CoAP/Wi-SUN device management library.
-- **[RISC-V battery management system](https://www.startupindia.gov.in/content/sih/en/ams-application/challenge.html?applicationId=614af7f6e4b0552866de1c9b)** — Built at Webber Electrocorp. The project won the Uber Green Mobility Innovation Challenge.
 
 ## Community and speaking
 
@@ -24,7 +33,6 @@ Open to open-hardware collaborations, firmware security reviews, speaking invita
 <details>
 <summary>More embedded projects and contributions</summary>
 
-- **[Volla OS 16.0 Beta Testing](https://github.com/HelloVolla/volla-os-beta-test/issues?q=author%3Ashiivamgupta)** — Regression-tested wake gestures, camera, fingerprint, and battery behavior on Volla Quintus. Three of four issues were resolved.
 - **[AUTOSAR software demo](https://github.com/shiivamgupta/AUTOSAR-SOFTWARE-DEMO)** — Open-source AUTOSAR software demo in C.
 - **[S32K144-EVB-FreeRTOS](https://github.com/shiivamgupta/S32K144-EVB-FreeRTOS)** — FreeRTOS bring-up and C examples for the NXP S32K144-EVB.
 - **[Build your own embedded projects](https://github.com/shiivamgupta/build-your-own-embedded-projects)** — Hands-on guide to building embedded technologies from scratch.
@@ -32,17 +40,13 @@ Open to open-hardware collaborations, firmware security reviews, speaking invita
 </details>
 
 <details>
-<summary>More community work, talks, roles, and press</summary>
+<summary>More community work, talks, and roles</summary>
 
 **BitShala.** Lead the Embedded & AI Privacy, Bitcoin Hardware & Sovereignty, and Bitcoin Mining clubs. Contribute to the AI for Open Source Club. Weekly sessions and workshops reach roughly 150–250 engineers and builders per session. Firmware reviews include Trezor TrustZone and secure element mapping and Coldcard RNG analysis.
-
-**Hardware collaborations.** M5Stack, Seeed Studio, Volla, PlugMate, Trezor, Ledger, Tangem, Apricorn, RT-Thread, and Solos.
 
 **Industry roles.** Global ambassador for Arm (since 2019) and RT-Thread. AWS Community Builder / Ambassador. Wi-SUN Alliance PHY voter and ambassador. Plan B Network and Tangem ambassador.
 
 **Talks and events.** Instructor at Bitplebs Summit (April 2026). Speaker and workshop lead at BOSS Summit (2026). Speaker at Plan B Forum Lugano (July 2025) and Bitcoin Conference Indonesia (2025). Speaker and workshop lead at Arm Developer Summits, Cisco AI & Security Summits, and India Electronics Week. First place in the 2026 Cisco Offensive Summit Bengaluru CTF.
-
-**Press.** Ranked seventh globally at Plan ₿ Business School and was featured among 21 international fellows in [Corriere del Ticino](https://www.cdt.ch/news/ticino/al-termine-la-quarta-edizione-della-plan-summer-school-21-gli-studenti-meritevoli-giunti-a-lugano-da-tutto-il-mondo-per-studiare-bitcoin-400794). Also featured in [Diario El Salvador](https://diarioelsalvador.com/estudiantes-de-cubo-se-conectan-con-fondos-de-inversion-en-bitcoin/678007/) for connecting with Bitcoin investment funds.
 
 </details>
 
