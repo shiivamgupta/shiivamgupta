@@ -12,30 +12,30 @@ Ranked seventh globally at Plan ₿ Business School and was featured among 21 in
 
 ## Privacy phones and open hardware
 
-- **[Volla OS 16.0 Beta Testing](https://github.com/HelloVolla/volla-os-beta-test/issues?q=author%3Ashiivamgupta)**. I helped test Volla OS on the privacy-focused Volla Quintus phone, covering double-tap wake, camera, fingerprint, and battery diagnostics. Three of the four tracked issues were resolved.
+- **[Volla OS 16.0 Beta Testing](https://github.com/HelloVolla/volla-os-beta-test/)**. I helped test Volla OS on the privacy-focused Volla Quintus phone, covering double-tap wake, camera, fingerprint, and battery diagnostics. Three of the four tracked issues were resolved.
 - **Hardware collaborations.** I’ve worked with M5Stack, Seeed Studio, Volla, PlugMate, Trezor, Ledger, Tangem, Apricorn, RT-Thread, and Solos.
 
 ## Selected work
 
 - **[RISC-V battery management system](https://www.startupindia.gov.in/content/sih/en/ams-application/challenge.html?applicationId=614af7f6e4b0552866de1c9b)**. I built the system at Webber Electrocorp. The project won the Uber Green Mobility Innovation Challenge.
-- **[Walkie-Talkie-LoRa](https://github.com/shiivamgupta/Walkie-Talkie-LoRa)** — Off-grid LoRa and ESP-NOW communicator on the M5Stack Cardputer ADV. Reached Stage 2 of the 2026 M5Stack Global Innovation Contest.
-- **[VibroSense AI](https://github.com/shiivamgupta/vibrosense-ai-nrf54lm20)** — Industrial vibration anomaly detection on the Nordic nRF54LM20 DK using Zephyr, BLE Mesh, and on-device ML.
-- **[OpenCSMP](https://github.com/ciscoDevNet/csmp-agent-lib)** — Contributed to Cisco's open-source CoAP/Wi-SUN device management library.
+- **[Walkie-Talkie-LoRa](https://github.com/shiivamgupta/Walkie-Talkie-LoRa)**. Off-grid LoRa and ESP-NOW communicator on the M5Stack Cardputer ADV. Reached Stage 2 of the 2026 M5Stack Global Innovation Contest.
+- **[VibroSense AI](https://github.com/shiivamgupta/vibrosense-ai-nrf54lm20)**. Industrial vibration anomaly detection on the Nordic nRF54LM20 DK using Zephyr, BLE Mesh, and on-device ML.
+- **[OpenCSMP](https://github.com/ciscoDevNet/csmp-agent-lib)**. Contributed to Cisco's open-source CoAP/Wi-SUN device management library.
 
 ## Community and speaking
 
-- **BitShala founder and lead** — Run weekly technical sessions, workshops, and firmware teardowns. The community reaches 5,000+ members across X and Discord.
-- **Cisco Offensive Summit Bengaluru** — Co-organizer and badge firmware lead (2024–2026).
-- **RT-Thread Global Tech Conference** — Speaker (2023–2025).
+- **BitShala Hardware & Sovereignty Club Founder & Lead**. Run weekly technical sessions, workshops, and firmware teardowns. The community reaches 5,000+ members across X and Discord.
+- **Cisco Offensive Summit Bengaluru**. Co-organizer and badge firmware lead (2024–2026).
+- **RT-Thread Global Tech Conference**. Speaker (2023–2025).
 
 Open to open-hardware collaborations, firmware security reviews, speaking invitations, and remote Embedded Linux or firmware consulting. [Get in touch on LinkedIn](https://www.linkedin.com/in/theembeddedsoftwareengineer/).
 
 <details>
 <summary>More embedded projects and contributions</summary>
 
-- **[AUTOSAR software demo](https://github.com/shiivamgupta/AUTOSAR-SOFTWARE-DEMO)** — Open-source AUTOSAR software demo in C.
-- **[S32K144-EVB-FreeRTOS](https://github.com/shiivamgupta/S32K144-EVB-FreeRTOS)** — FreeRTOS bring-up and C examples for the NXP S32K144-EVB.
-- **[Build your own embedded projects](https://github.com/shiivamgupta/build-your-own-embedded-projects)** — Hands-on guide to building embedded technologies from scratch.
+- **[AUTOSAR software demo](https://github.com/shiivamgupta/AUTOSAR-SOFTWARE-DEMO)**. Open-source AUTOSAR software demo in C.
+- **[S32K144-EVB-FreeRTOS](https://github.com/shiivamgupta/S32K144-EVB-FreeRTOS)**. FreeRTOS bring-up and C examples for the NXP S32K144-EVB.
+- **[Build your own embedded projects](https://github.com/shiivamgupta/build-your-own-embedded-projects)**. Hands-on guide to building embedded technologies from scratch.
 
 </details>
 
