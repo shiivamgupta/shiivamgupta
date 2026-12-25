@@ -18,7 +18,7 @@ Based in Bengaluru, India · 14+ years building bare-metal C/C++, RTOS, Embedded
 | **[Cisco Offensive Summit Badge 2026](https://github.com/Cisco-Offensive-Summit/badge-2026)** | Co-organizer since 2024; designed firmware and built the onboard app store for the open-source security conference hardware badge. |
 | **Cisco OpenCSMP** | Contributed to Cisco's open-source CoAP/Wi-SUN IoT device management protocol *(add your repo/PR link here)*. |
 | **[Volla OS 16.0 Beta Testing](https://github.com/HelloVolla/volla-os-beta-test/issues?q=author%3Ashiivamgupta)** | Hardware & OS regression testing on Volla Quintus (double-tap wake, camera, fingerprint, and battery diagnostics; 3 of 4 issues resolved). |
-| **[RISC-V BMS — Uber Challenge Winner](https://www.uber.com/in/en/newsroom/uber-announces-winners-of-the-green-mobility-innovation-challenge/)** | Built a RISC-V-based Battery Management System at Webber Electrocorp; winner of the Uber Green Mobility Innovation Challenge. |
+| **[RISC-V BMS - Uber Challenge Winner](https://www.startupindia.gov.in/content/sih/en/ams-application/challenge.html?applicationId=614af7f6e4b0552866de1c9b)** | Built a RISC-V-based Battery Management System at Webber Electrocorp; winner of the Uber Green Mobility Innovation Challenge. |
 | **[AUTOSAR-SOFTWARE-DEMO](https://github.com/shiivamgupta/AUTOSAR-SOFTWARE-DEMO)** | Open-source C AUTOSAR software demo (35★, 15 forks). |
 | **[S32K144-EVB-FreeRTOS](https://github.com/shiivamgupta/S32K144-EVB-FreeRTOS)** | FreeRTOS bring-up and examples for NXP S32K144-EVB in C (25★, 10 forks). |
 | **[build-your-own-embedded-projects](https://github.com/shiivamgupta/build-your-own-embedded-projects)** | Hands-on embedded systems guide for building core technologies from scratch (13★). |
